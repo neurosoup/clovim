@@ -6,15 +6,14 @@ Requires Neovim 0.10+ and a logged-in [Claude Code](https://code.claude.com) CLI
 
 ## Setup
 
-Install with Neovim's built-in plugin manager, `vim.pack` (Neovim 0.12+). The repository is private,
-so Git must already be able to clone it without prompting (for example after `gh auth setup-git`).
+Install with Neovim's built-in plugin manager, `vim.pack` (Neovim 0.12+).
 
 ```lua
 vim.pack.add({ 'https://github.com/neurosoup/clovim' })
 
 require('clovim').setup({
   model = 'sonnet',          -- alias or full model name
-  config_dir = '~/.claude',  -- account to use, e.g. '~/.qlaude'
+  config_dir = '~/.claude',  -- account to use, e.g. '~/.claude-work'
 })
 
 vim.keymap.set('n', '<leader>?', require('clovim').ask, { desc = 'Ask Claude about Neovim' })
@@ -58,3 +57,7 @@ hooks, plugins and MCP servers are not loaded. Sessions are not saved.
 
 With `include_config`, every `.lua` and `.vim` file under `stdpath('config')` (except `pack/`, up to
 200 kB) is sent to Anthropic with the question. Keep secrets out of those files or turn it off.
+
+## Credits
+
+Co-authored with Claude (Anthropic).

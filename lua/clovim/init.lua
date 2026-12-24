@@ -4,7 +4,7 @@ local M = {}
 local defaults = {
   cmd = 'claude',
   model = 'sonnet', -- alias ('haiku', 'sonnet', 'opus') or full model name
-  -- Claude Code config directory of the account to use, e.g. '~/.qlaude'.
+  -- Claude Code config directory of the account to use, e.g. '~/.claude-work'.
   -- nil: whatever account `claude` picks in Neovim's environment.
   config_dir = nil,
   effort = nil, -- 'low' | 'medium' | 'high' | 'xhigh' | 'max'
